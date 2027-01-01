@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-go@v7
         with: {go-version-file: go.mod}
       - run: go generate -skip readme ./...
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
       - run: go test -race -covermode=atomic ./...
 
   build-app:
